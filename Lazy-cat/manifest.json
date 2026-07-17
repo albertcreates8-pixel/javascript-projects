@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Cat Gatekeeper Clone",
+  "version": "1.0.0",
+  "description": "A cat blocks your screen for a few seconds when you open a site!",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["cat.png"],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ]
+}
